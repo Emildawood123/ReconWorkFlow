@@ -2128,6 +2128,7 @@ corptech-ai-dev.andurildev.com
 corptech-annual-planning.non-prod.eng.anduril.dev
 corptech-annual-planning.qa.eng.anduril.dev
 corptech-ops-team-resourcing.non-prod.eng.anduril.dev
+corptech-ops-team-resourcing.qa.eng.anduril.dev
 corptech-platform-planner.non-prod.eng.anduril.dev
 corptech-resource-control-qa.eng.anduril.dev
 corptech-resource-control-stg.eng.anduril.dev
@@ -2844,6 +2845,7 @@ dragnet-stg.eng.anduril.dev
 dragnet.eng.anduril.dev
 dragnet.non-prod.eng.anduril.dev
 dragon-slayer.non-prod.eng.anduril.dev
+draw.dev.forge-mgmt.anduril.dev
 draw.mfx.andurildev.com
 dream.non-prod.eng.anduril.dev
 dreammachine.fai.anduril.dev
@@ -3485,6 +3487,7 @@ forge-dev.sandbox.anduril.au
 forge-dev.sandbox.anduril.com.au
 forge-dev7.anduril.dev
 forge-devy.itools-dev.anduril.dev
+forge-dnc-demo.non-prod.eng.anduril.dev
 forge-gateway.non-prod.eng.anduril.dev
 forge-guide-slackbot.non-prod.eng.anduril.dev
 forge-live-dashboard.non-prod.eng.anduril.dev
@@ -4071,6 +4074,8 @@ id.acme.superhuman.com
 id.epicgames.dev
 id.superhuman.com
 id2e-dev.andurildev.com
+idea-pong-b292c64c.non-prod.eng.anduril.dev
+idea-template-just-the-template-pls.non-prod.eng.anduril.dev
 idea-template-maker.non-prod.eng.anduril.dev
 idea-template-starter.non-prod.eng.anduril.dev
 identity.wolt.com
@@ -5704,7 +5709,9 @@ nightcrawler-dev.andurildev.com
 nimbus.foundations-dev.anduril.dev
 nimbus.foundations.anduril.dev
 nix-cache-upload.dev.forge-mgmt.anduril.dev
+nix-cache-upload.forge-mgmt.anduril.dev
 nix-cache.dev.forge-mgmt.anduril.dev
+nix-cache.forge-mgmt.anduril.dev
 nix.andurildev.com
 nix.dev.anduril.com
 nlb-api-passthrough.itools.anduril.dev
@@ -5835,6 +5842,7 @@ op-scim.security.anduril.dev
 open-architecture.non-prod.eng.anduril.dev
 openbao-dev.security.anduril.dev
 openbao.security.anduril.dev
+opencost.mdp-sandbox.eng.anduril.dev
 openproject.anduril.dev
 opensearch-mcp.mdp-sandbox.eng.anduril.dev
 opensearch.mdp-dev.eng.anduril.dev
@@ -7805,6 +7813,7 @@ vincent.local-dev.whatnot.com
 vincent.whatnot.com
 vincent7.local-dev.whatnot.com
 violet.jip.anduril.com
+visitor-portal.non-prod.eng.anduril.dev
 vmalert.mdp-dev.eng.anduril.dev
 vmalert.mdp-sandbox.eng.anduril.dev
 vmauth.dev.eng.anduril.dev
