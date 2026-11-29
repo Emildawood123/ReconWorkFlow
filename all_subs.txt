@@ -3835,6 +3835,7 @@ grafana.hpc.anduril.dev
 grafana.itools-dev.anduril.dev
 grafana.live-service.whatnot.com
 grafana.mdp-dev.eng.anduril.dev
+grafana.mdp-prod.eng.anduril.dev
 grafana.mdp-sandbox.eng.anduril.dev
 grafana.network.anduril.dev
 grafana.rdf.anduril.au
@@ -5842,6 +5843,8 @@ op-scim.security.anduril.dev
 open-architecture.non-prod.eng.anduril.dev
 openbao-dev.security.anduril.dev
 openbao.security.anduril.dev
+opencost.mdp-dev.eng.anduril.dev
+opencost.mdp-prod.eng.anduril.dev
 opencost.mdp-sandbox.eng.anduril.dev
 openproject.anduril.dev
 opensearch-mcp.mdp-sandbox.eng.anduril.dev
@@ -6067,6 +6070,8 @@ piv.usmc.anduril.com
 piv.usn.anduril.com
 pl.wolt.com
 plane.anduril.dev
+plat-2h-smoke.mdp-dev.eng.anduril.dev
+plat-2h-smoke.mdp-sandbox.eng.anduril.dev
 platform-qa.eng.anduril.dev
 platform-stg.eng.anduril.dev
 platform.epicgames.dev
@@ -6094,6 +6099,7 @@ podinfo.mdp-dev.anduril.dev
 podinfo.mdp-dev.eng.anduril.dev
 podinfo.rdf-dev.gov.anduril.dev
 polarion.plm.anduril.dev
+polaris-mfg.ew.anduril.dev
 policy-bot-staging.andurildev.com
 policy-bot.anduril.dev
 policy-bot.andurildev.au
@@ -7192,6 +7198,8 @@ staging.trs.framework.anduril.dev
 stagingc.superhuman.com
 staginge.anduril.com
 star-route.non-prod.eng.anduril.dev
+stas-test.mdp-dev.eng.anduril.dev
+stas-test.mdp-sandbox.eng.anduril.dev
 stas.non-prod.eng.anduril.dev
 state-of-the-floor-3100.non-prod.eng.anduril.dev
 state-of-the-floor-3100.qa.eng.anduril.dev
@@ -7591,6 +7599,7 @@ trino.rdf-dev.gov.anduril.dev
 trino.rdf-prod.gov.anduril.dev
 trino.rdf.anduril.au
 trionda.anduril.com
+trivell-homepage.non-prod.eng.anduril.dev
 troubleshooting-app.non-prod.eng.anduril.dev
 troubleshooting-guide-eagleeye.non-prod.eng.anduril.dev
 trs-ci.andurildev.com
@@ -7654,8 +7663,12 @@ undersea-dominance-action-center.non-prod.eng.anduril.dev
 undersea-dominance-war-room.non-prod.eng.anduril.dev
 united.anduril.com
 united.anduril.dev
+uns-2h-smoke.mdp-dev.eng.anduril.dev
+uns-2h-smoke.mdp-sandbox.eng.anduril.dev
 uns-api.mdp-sandbox.eng.anduril.dev
 uns-bot.mdp-sandbox.eng.anduril.dev
+uns-onboard-smoke.mdp-dev.eng.anduril.dev
+uns-onboard-smoke.mdp-sandbox.eng.anduril.dev
 uns.mdp-dev.eng.anduril.dev
 uns.mdp-sandbox.eng.anduril.dev
 updog-api.non-prod.eng.anduril.dev
