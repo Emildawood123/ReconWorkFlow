@@ -1153,6 +1153,8 @@ aw-remote.app.bazel.anduril.dev
 aw-remote.aw-remote.anduril.dev
 aw-remote.bazel.anduril.dev
 awc.tc.eng.anduril.au
+awm-inner.sandbox.andurildev.au
+awm-outer.sandbox.andurildev.au
 aws-revert-test.non-prod.eng.anduril.dev
 aws.anduril.com.au
 aws.andurildev.au
@@ -5290,6 +5292,8 @@ maritime-sc-crows-nest.non-prod.eng.anduril.dev
 maritime-serpentine.andurildev.com
 maritime-test.andurildev.com
 maritime-urs-pipeline.andurildev.com
+maritime-whirlpool.eng.anduril.dev
+maritime-whirlpool.non-prod.eng.anduril.dev
 maritime.anduril.com
 maritime.andurildev.com
 maritimewarroom-partybus.non-prod.eng.anduril.dev
@@ -5469,6 +5473,7 @@ metric.epicgames.dev
 metrics-archive.andurildev.au
 metrics-cluster.metrics.andurildev.au
 metrics-dev.andurildev.com
+metrics-lake.andurildev.au
 metrics-site.non-prod.eng.anduril.dev
 metrics.anduril.dev
 metrics.andurildev.au
@@ -5558,6 +5563,7 @@ mmi-demo.andurildev.com
 mobile-sentry.andurildev.com
 mobile.epicgames.dev
 mobile.gq1.dev2.k.wolt.com
+mobius.non-prod.eng.anduril.dev
 moccasin.anduril.com
 mock.dev.odoo.anduril.dev
 monet-dev.redbud.anduril.dev
@@ -7131,6 +7137,8 @@ spectra.non-prod.eng.anduril.dev
 spend-comrade-qa.eng.anduril.dev
 spend-comrade.non-prod.eng.anduril.dev
 sphf.anduril.dev
+spire-oidc.non-prod.eng.anduril.dev
+spire-oidc.prod.eng.anduril.dev
 splunkhec-ingest.toolbox.security.anduril.dev
 spqcd-supervisor-board.non-prod.eng.anduril.dev
 sqda-dashboard-qa.eng.anduril.dev
@@ -7665,6 +7673,12 @@ united.anduril.com
 united.anduril.dev
 uns-2h-smoke.mdp-dev.eng.anduril.dev
 uns-2h-smoke.mdp-sandbox.eng.anduril.dev
+uns-2i-data-x.mdp-dev.eng.anduril.dev
+uns-2i-data-x.mdp-sandbox.eng.anduril.dev
+uns-2i-data.mdp-dev.eng.anduril.dev
+uns-2i-data.mdp-sandbox.eng.anduril.dev
+uns-2j-kn.mdp-dev.eng.anduril.dev
+uns-2j-kn.mdp-sandbox.eng.anduril.dev
 uns-api.mdp-sandbox.eng.anduril.dev
 uns-bot.mdp-sandbox.eng.anduril.dev
 uns-onboard-smoke.mdp-dev.eng.anduril.dev
