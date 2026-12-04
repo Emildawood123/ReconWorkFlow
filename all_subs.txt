@@ -171,6 +171,8 @@ a.wolt.com
 a1-ais-launch.non-prod.eng.anduril.dev
 a1-altius600-launch-tracker.eng.anduril.dev
 a1-altius600-launch-tracker.non-prod.eng.anduril.dev
+a1-bamboo-b500-launch-tracker.eng.anduril.dev
+a1-bamboo-b500-launch-tracker.non-prod.eng.anduril.dev
 a1-cardinal-launch-tracker.eng.anduril.dev
 a1-cardinal-launch-tracker.non-prod.eng.anduril.dev
 a1-shared-services-intake.eng.anduril.dev
@@ -435,6 +437,7 @@ administratorselopu.util.wolt.com
 administratum.anduril.dev
 adminjs.allvoices-dev.eng.anduril.dev
 adminka.acme.superhuman.com
+adminka.apple.superhuman.com
 adminka.palantir.superhuman.com
 adminlatin.util.wolt.com
 admins.internal-backupuserjenkins.util.wolt.com
@@ -551,6 +554,7 @@ ais-dashboards.non-prod.eng.anduril.dev
 ais-demo-1.andurildev.com
 ais-infra-testing.andurildev.com
 ais-infra-testingo.andurildev.com
+ais-insight.non-prod.eng.anduril.dev
 ais-it-kb.non-prod.eng.anduril.dev
 ais-line-replay.non-prod.eng.anduril.dev
 ais-startup-replication-tracker.eng.anduril.dev
@@ -761,6 +765,7 @@ api.acme.superhuman.com
 api.agd-data-analytics.gov.anduril.dev
 api.ahp.security.anduril.dev
 api.anduril.com.au
+api.apple.superhuman.com
 api.assets.whatnot.com
 api.bild.anduril.dev
 api.condor-dev.anduril.dev
@@ -1702,6 +1707,7 @@ cert.epicgames.dev
 cetus.wolt.com
 cf-173-245-48-11g.dev2.k.wolt.com
 cf-190-93-245-149w.dev2.k.wolt.com
+cf-gs-test.mtls.non-prod.eng.anduril.dev
 cf-gs-test.non-prod.eng.anduril.dev
 cf-gs-test.stage.eng.anduril.dev
 cf-protected-wwwy.xoxobride.com.cdn.dev2.k.wolt.com
@@ -2951,6 +2957,7 @@ e5a6m3eunhv9i5g4tfdvarufjrs0t0or.anduril.com
 ea.non-prod.eng.anduril.dev
 eagle-eye.andurildev.com
 eagle.anduril.com
+eagleeye-build.non-prod.eng.anduril.dev
 eagleeye-mil.non-prod.eng.anduril.dev
 eastusi.cloudapp.epicgames.dev
 ebb.anduril.dev
@@ -3653,6 +3660,7 @@ gateway-tls-test-dev.non-prod.eng.anduril.dev
 gateway-tls-test.non-prod.eng.anduril.dev
 gateway-wwwhelpservera.util.wolt.com
 gateway.acme.superhuman.com
+gateway.apple.superhuman.com
 gateway.connect.epicgames.dev
 gateway.edge.messenger.dev2.k.wolt.com
 gateway.forge-dev.eng.anduril.dev
@@ -3868,6 +3876,7 @@ gq1.epicgames.dev
 gq1.whatnot.com
 gq1g.dev2.k.wolt.com
 gr-sitm.util.wolt.com
+gradle.build.andurildev.com
 grafana-dev.security.anduril.dev
 grafana-euw2.voyager-irldev.anduril.dev
 grafana-gov.network.anduril.dev
@@ -4254,6 +4263,8 @@ integrations-master.wolt.com
 integrations-masteri.wolt.com
 integrations.wolt.com
 integrationso.wolt.com
+intel-os.mtls.non-prod.eng.anduril.dev
+intel-os.non-prod.eng.anduril.dev
 internal-backupuserjenkins.util.wolt.com
 internal-docs.ads.anduril.dev
 internal-facing-profiles.non-prod.eng.anduril.dev
@@ -4283,6 +4294,7 @@ international.e.preview.dev.whatnot.com
 interview-track.eng.anduril.dev
 interview-track.non-prod.eng.anduril.dev
 introlinksbilling1.util.wolt.com
+inventory-aging.non-prod.eng.anduril.dev
 inventory-management-service.wolt.com
 inventory-management-service3.wolt.com
 investment-sandbox-qa.eng.anduril.dev
@@ -4463,6 +4475,7 @@ k8s.util.wolt.com
 k8s.wolt.com
 kace.anduril.com
 kace.anduril.dev
+kagent.mdp-qa.eng.anduril.dev
 kagent.mdp-sandbox.eng.anduril.dev
 kahuna-testbed.anduril.com
 kahuna-testbedy.anduril.com
@@ -5467,6 +5480,7 @@ mdp-web.mdp-prod.eng.anduril.dev
 mdp-web.mdp-qa.eng.anduril.dev
 mdp.eng.anduril.dev
 me-work-management.hm-poc.anduril.dev
+me-workbench-ui.non-prod.eng.anduril.dev
 me.epicgames.dev
 meat.superhuman.com
 media-staging.superhuman.com
@@ -5876,6 +5890,7 @@ observatory.eng.anduril.dev
 observatory.non-prod.eng.anduril.dev
 observatory.qa.eng.anduril.dev
 observatory.stage.eng.anduril.dev
+oc-55-milk-run-manifest.non-prod.eng.anduril.dev
 oc-55-receiving-log.non-prod.eng.anduril.dev
 oc55-abc-lookup.non-prod.eng.anduril.dev
 oc55-batching-qatool.non-prod.eng.anduril.dev
@@ -5990,6 +6005,7 @@ otto2-persist-probe.qa.eng.anduril.dev
 otto2-v2e2e-cap1.non-prod.eng.anduril.dev
 otto2-v2e2e-cap1.qa.eng.anduril.dev
 otto2-v2e2e-cap2.non-prod.eng.anduril.dev
+oui-dev.eng.anduril.dev
 outbound-mail.epicgames.dev
 outline.mfx.andurildev.com
 outline.non-prod.eng.anduril.dev
@@ -6023,6 +6039,7 @@ palmetto.jip.anduril.com
 pangea-dev.non-prod.eng.anduril.dev
 panorama.network.anduril.dev
 partnerlinksbillingg.util.wolt.com
+parts-map-22m.non-prod.eng.anduril.dev
 partybus-api.eng.anduril.dev
 partybus-api.non-prod.eng.anduril.dev
 partybus-api.stage.eng.anduril.dev
@@ -6093,10 +6110,12 @@ personnel-operations-tracker.eng.anduril.dev
 personnel-operations-tracker.non-prod.eng.anduril.dev
 pest.anduril.dev
 pestv2.anduril.dev
+pfep-mflow.non-prod.eng.anduril.dev
 pfep-tracker-app.non-prod.eng.anduril.dev
 pfep-tracker.non-prod.eng.anduril.dev
 pfep-trackerapp.non-prod.eng.anduril.dev
 pfep.non-prod.eng.anduril.dev
+pfep.qa.eng.anduril.dev
 pfmea-assistant.non-prod.eng.anduril.dev
 ph.epicgames.dev
 phabricator.anduril.dev
@@ -6756,6 +6775,7 @@ roadhouse.anduril.com
 roadmaps.non-prod.eng.anduril.dev
 roadrunner-dev.andurildev.com
 roadrunner-docs.non-prod.eng.anduril.dev
+roadrunner-incidents.eng.anduril.dev
 roadrunner-incidents.non-prod.eng.anduril.dev
 roadrunner-mfg-test.andurildev.com
 roadrunner-nest-board.non-prod.eng.anduril.dev
@@ -6763,6 +6783,7 @@ roadrunner-nest-board.qa.eng.anduril.dev
 roadrunner-staging.andurildev.com
 roadrunner-te-logbooks.eng.anduril.dev
 roadrunner-te-logbooks.non-prod.eng.anduril.dev
+roadrunner-te-preflight-checklist.eng.anduril.dev
 roadrunner-te-preflight-checklist.non-prod.eng.anduril.dev
 roadrunner-trainer.non-prod.eng.anduril.dev
 roadrunner.anduril.dev
@@ -6848,6 +6869,7 @@ sac.anduril.dev
 safari-0.crucible.andurildev.com
 safeframe.epicgames.dev
 safeframe.wolt.com
+safety-assurance.eng.anduril.dev
 safety-assurance.non-prod.eng.anduril.dev
 saguaro-qa.anduril.com
 saguaro.andurildev.com
@@ -7152,6 +7174,7 @@ sl.whatnot.com
 slack.agent-platform-dev.andurildev.com
 slackbot.anduril.dev
 slideflow.non-prod.eng.anduril.dev
+smart-pn-service.mdp-dev.eng.anduril.dev
 smart-pn-service.mdp-sandbox.eng.anduril.dev
 smbcai-obs.andurildev.com
 smithy.anduril.dev
@@ -7278,6 +7301,7 @@ staging.e.preview.dev.whatnot.com
 staging.email.whatnot.com
 staging.epicgames.dev
 staging.live-service.whatnot.com
+staging.mfx.anduril.com
 staging.ngc2-me.anduril.dev
 staging.superhuman.com
 staging.trs.framework.anduril.dev
@@ -7985,8 +8009,10 @@ wandb.gov.united.anduril.dev
 war-on-clicks.non-prod.eng.anduril.dev
 warehouse-slotting.non-prod.eng.anduril.dev
 warehouse-utilization.non-prod.eng.anduril.dev
+warehouse-utilization.qa.eng.anduril.dev
 warehouseapp.non-prod.eng.anduril.dev
 warehousing-wbr.non-prod.eng.anduril.dev
+warehousing-wbr.qa.eng.anduril.dev
 warfighter-systems-portal.eng.anduril.dev
 warfighter-systems-portal.non-prod.eng.anduril.dev
 warfighter-systems-portal.qa.eng.anduril.dev
