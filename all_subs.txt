@@ -1483,6 +1483,7 @@ bundle-station-dev.non-prod.eng.anduril.dev
 bundle-station-qa.eng.anduril.dev
 bundle-station.itools.anduril.dev
 bundle-station.non-prod.eng.anduril.dev
+bundler.anduril.au
 bungefarms-comq.mail.protection.dev2.k.wolt.com
 bunker.anduril.com
 burningmoons.dev2.k.wolt.com
@@ -2141,6 +2142,7 @@ converse-web-static.wolt.com
 converselensbillingg.util.wolt.com
 conversem.util.wolt.com
 coogi1s.dev2.k.wolt.com
+cool-test-app.non-prod.eng.anduril.dev
 copetitioner.dev2.k.wolt.com
 corcato.dev2.k.wolt.com
 core.epicgames.dev
@@ -5617,6 +5619,7 @@ minio-sandbox.andurildev.com
 mirror.sscs.security.anduril.dev
 mirrorload0.whatnot.com
 mirrorserv.anduril.au
+mirrorserv2.anduril.au
 missiles.andurildev.com
 mission-control.non-prod.eng.anduril.dev
 mission-sim-ingest.observability-dev.andurildev.com
@@ -6047,6 +6050,7 @@ palmetto.jip.anduril.com
 pangea-dev.non-prod.eng.anduril.dev
 panorama.network.anduril.dev
 partnerlinksbillingg.util.wolt.com
+parts-map-22m.eng.anduril.dev
 parts-map-22m.non-prod.eng.anduril.dev
 partybus-api.eng.anduril.dev
 partybus-api.non-prod.eng.anduril.dev
