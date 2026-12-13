@@ -387,6 +387,9 @@ adam-qa.eng.anduril.dev
 adam-stg.eng.anduril.dev
 adam.eng.anduril.dev
 adam.non-prod.eng.anduril.dev
+addon-test-a.mdp-dev.eng.anduril.dev
+addon-test-a.mdp-sandbox.eng.anduril.dev
+addon-test-b.mdp-dev.eng.anduril.dev
 adidas.util.wolt.com
 adm.b.db.dev2.k.wolt.com
 adma-query.non-prod.eng.anduril.dev
@@ -589,6 +592,7 @@ alertmanager.agd-data-analytics.gov.anduril.dev
 alertmanager.etl-dev.gov.anduril.dev
 alertmanager.ew.anduril.dev
 alertmanager.mdp-dev.eng.anduril.dev
+alertmanager.mdp-prod.eng.anduril.dev
 alertmanager.mdp-qa.eng.anduril.dev
 alertmanager.mdp-sandbox.eng.anduril.dev
 alertmanager.ml-prod.gov.anduril.dev
@@ -665,6 +669,7 @@ analytics.whatnot.com
 analyticsbouncescm.util.wolt.com
 analyticso.whatnot.com
 anarchy.non-prod.eng.anduril.dev
+anc-pmr-playbook.eng.anduril.dev
 anc-pmr-playbook.non-prod.eng.anduril.dev
 andes-dev.anduril.com
 andes.anduril.com
@@ -756,6 +761,7 @@ anvil.anduril.dev
 aol.anduril.com
 aonia.non-prod.eng.anduril.dev
 aos-design-library.non-prod.eng.anduril.dev
+aos-hackathon.eng.anduril.dev
 aos-hackathon.non-prod.eng.anduril.dev
 aozuqiukou.dev2.k.wolt.com
 ap.epicgames.dev
@@ -1099,6 +1105,7 @@ atlase.cloudapp.epicgames.dev
 atlassian-ingest.toolbox-dev.security.anduril.dev
 atlassian-ingest.toolbox.security.anduril.dev
 atlassian-stage.anduril.dev
+atp-runner.non-prod.eng.anduril.dev
 attack-db-qa.eng.anduril.dev
 attack-db-stg.eng.anduril.dev
 attack-db.non-prod.eng.anduril.dev
@@ -1635,6 +1642,7 @@ cartographer.anduril.dev
 casandra17c.dev2.k.wolt.com
 cascade.anduril.com
 cascade.andurildev.com
+cashflow-hub.non-prod.eng.anduril.dev
 cashier-lensbillingc.util.wolt.com
 cashier.wolt.com
 cashierk.wolt.com
@@ -1833,6 +1841,7 @@ ciccioneissima.dev2.k.wolt.com
 ciconsumer.util.wolt.com
 cid-83abc90150b0362es.photos.dev2.k.wolt.com
 cieautomotive-comc.mail.protection.dev2.k.wolt.com
+cint.anduril.dev
 ciostage.epicgames.dev
 cip.epicgames.dev
 cipher-qa.eng.anduril.dev
@@ -2469,6 +2478,8 @@ db.international.e.preview.dev.whatnot.com
 db.plm.anduril.dev
 db.tc.anduril.au
 db.tc.eng.anduril.dev
+dbhub.forge-prod.eng.anduril.dev
+dbhub.forge-qa.eng.anduril.dev
 dbtdocs.agd-data-analytics.gov.anduril.dev
 dbtdocs.gov.talos.anduril.dev
 dbtdocs.gov.usaf.anduril.dev
@@ -2572,6 +2583,7 @@ des-supply-chain-analytics.non-prod.eng.anduril.dev
 deschard-com.mail.protection.dev2.k.wolt.com
 desert-guardian-itar.anduril.com
 desert-guardian.anduril.com
+design-quality-standards.non-prod.eng.anduril.dev
 design-survival-guide-qa.eng.anduril.dev
 design-survival-guide.non-prod.eng.anduril.dev
 design-survival-guide.qa.eng.anduril.dev
@@ -2862,6 +2874,7 @@ dns2.andurildev.com
 dns2.authentication.wolt.com
 dns2.connect.epicgames.dev
 dnstest.sandbox.sitl-manager-dev.andurildev.com
+do3.non-prod.eng.anduril.dev
 doc-release-runner-qa.eng.anduril.dev
 doc-release-runner-stg.eng.anduril.dev
 doc-release-runner.eng.anduril.dev
@@ -3563,6 +3576,7 @@ flytrap.anduril.com
 fm-demo.wss.anduril.dev
 fm.wss.anduril.dev
 fmipwebo.util.wolt.com
+fms-ci-tracker.non-prod.eng.anduril.dev
 fms-dev-beef.plm.anduril.dev
 fms-ops-kuwait.eng.anduril.dev
 fms-ops-kuwait.non-prod.eng.anduril.dev
@@ -4551,6 +4565,7 @@ k8s.util.wolt.com
 k8s.wolt.com
 kace.anduril.com
 kace.anduril.dev
+kagent.mdp-prod.eng.anduril.dev
 kagent.mdp-qa.eng.anduril.dev
 kagent.mdp-sandbox.eng.anduril.dev
 kahuna-testbed.anduril.com
@@ -4644,6 +4659,7 @@ lattice-c2-bravo-3.andurildev.com
 lattice-c2-bravo-4.andurildev.com
 lattice-c2-pipeline.andurildev.com
 lattice-cluster.asv.maritime.andurildev.com
+lattice-compat-adoption.non-prod.eng.anduril.dev
 lattice-edge.andurildev.com
 lattice-ex.anduril.com
 lattice-intl.andurildev.au
@@ -4855,6 +4871,7 @@ ma-demo.andurildev.com
 ma-demo.dev.anduril.com
 ma-dev.andurildev.com
 ma-fleet-ops.non-prod.eng.anduril.dev
+ma-international-growth.non-prod.eng.anduril.dev
 ma-prod.andurildev.com
 ma-prod.dev.anduril.com
 ma-v2.andurildev.com
@@ -5558,6 +5575,7 @@ mdp-genesis.mdp-sandbox.eng.anduril.dev
 mdp-harness.mdp-sandbox.eng.anduril.dev
 mdp-lorepath.eng.anduril.dev
 mdp-lorepath.non-prod.eng.anduril.dev
+mdp-notifications.mdp-sandbox.eng.anduril.dev
 mdp-sandbox.eng.anduril.dev
 mdp-web.mdp-dev.anduril.dev
 mdp-web.mdp-dev.eng.anduril.dev
@@ -5699,6 +5717,7 @@ mirrorload0.whatnot.com
 mirrorserv.anduril.au
 mirrorserv2.anduril.au
 missiles.andurildev.com
+mission-control-panel.non-prod.eng.anduril.dev
 mission-control.non-prod.eng.anduril.dev
 mission-sim-ingest.observability-dev.andurildev.com
 mission-sim-ingest.observability.anduril.dev
@@ -5765,6 +5784,7 @@ mta-stsa.whatnot.com
 mtac.email.whatnot.com
 mtls.dev.dt.security.anduril.dev
 mtls.fidil-dev.security.anduril.dev
+mtls.intel-os.eng.anduril.dev
 mtls.prod.dt.security.anduril.dev
 music.preview.dev.whatnot.com
 mw-pbo-command-center.eng.anduril.dev
@@ -6063,6 +6083,7 @@ oracle-prapp-slackbot-ai-agent.non-prod.eng.anduril.dev
 oracle.qa2.tc.anduril.dev
 oracle.tc-api.plm.anduril.dev
 oracle.tc.anduril.au
+orbital-guardian-dev.andurildev.com
 orchestrator-int.anduril.com
 orchestrator.anduril.com
 orchestrator.andurildev.com
@@ -6107,6 +6128,8 @@ otto2-v2e2e-cap1.non-prod.eng.anduril.dev
 otto2-v2e2e-cap1.qa.eng.anduril.dev
 otto2-v2e2e-cap2.non-prod.eng.anduril.dev
 oui-dev.eng.anduril.dev
+oui.ai.usgw1.aws.anduril.dev
+oui.aisb.usgw1.aws.itools-dev.anduril.dev
 oui.eng.anduril.dev
 outbound-mail.epicgames.dev
 outline.mfx.andurildev.com
@@ -6590,6 +6613,7 @@ queue-infra-04.non-prod.eng.anduril.dev
 queue-infra-05.non-prod.eng.anduril.dev
 queue-infra-06.non-prod.eng.anduril.dev
 quickbeam.acm.epicgames.dev
+quickspect.non-prod.eng.anduril.dev
 quickwit.foundations-dev.anduril.dev
 quickwit.foundations-dev.anduril.dev.foundations-dev.anduril.dev
 quickwit.foundations.anduril.dev
@@ -6911,6 +6935,7 @@ rollouts.chidori-dev.eng.anduril.dev
 rollouts.chidori.eng.anduril.dev
 rolodex.anduril.dev
 roma.non-prod.eng.anduril.dev
+ronnyg-homepage.non-prod.eng.anduril.dev
 root.anduril.com
 roprint.wolt.com
 rosas-yummy-yums.wolt.com
@@ -8091,6 +8116,7 @@ vfx.voyager-irl.anduril.dev
 vfx.voyager-irldev.anduril.dev
 vh85.epicgames.dev
 victoria-logs.mdp-dev.eng.anduril.dev
+victoria-logs.mdp-prod.eng.anduril.dev
 victoria-logs.mdp-qa.eng.anduril.dev
 victoria-logs.mdp-sandbox.eng.anduril.dev
 victoria-metrics.mdp-dev.eng.anduril.dev
@@ -8127,6 +8153,7 @@ vincent7.local-dev.whatnot.com
 violet.jip.anduril.com
 visitor-portal.non-prod.eng.anduril.dev
 vmalert.mdp-dev.eng.anduril.dev
+vmalert.mdp-prod.eng.anduril.dev
 vmalert.mdp-qa.eng.anduril.dev
 vmalert.mdp-sandbox.eng.anduril.dev
 vmauth.dev.eng.anduril.dev
@@ -8173,8 +8200,10 @@ wandb.gov.mlops-test.anduril.dev
 wandb.gov.united.anduril.dev
 war-on-clicks.non-prod.eng.anduril.dev
 warehouse-slotting.non-prod.eng.anduril.dev
+warehouse-utilization.eng.anduril.dev
 warehouse-utilization.non-prod.eng.anduril.dev
 warehouse-utilization.qa.eng.anduril.dev
+warehouse-utilization.stage.eng.anduril.dev
 warehouseapp.non-prod.eng.anduril.dev
 warehousing-wbr.non-prod.eng.anduril.dev
 warehousing-wbr.qa.eng.anduril.dev
