@@ -389,7 +389,10 @@ adam.eng.anduril.dev
 adam.non-prod.eng.anduril.dev
 addon-test-a.mdp-dev.eng.anduril.dev
 addon-test-a.mdp-sandbox.eng.anduril.dev
+addon-test-a2.mdp-dev.eng.anduril.dev
+addon-test-a2.mdp-sandbox.eng.anduril.dev
 addon-test-b.mdp-dev.eng.anduril.dev
+addon-test-b.mdp-sandbox.eng.anduril.dev
 adidas.util.wolt.com
 adm.b.db.dev2.k.wolt.com
 adma-query.non-prod.eng.anduril.dev
@@ -2390,6 +2393,8 @@ data-api-mastery.util.wolt.com
 data-api-public-poss.util.wolt.com
 data-api-public.wolt.com
 data-api.wolt.com
+data-app.mdp-dev.eng.anduril.dev
+data-app.mdp-sandbox.eng.anduril.dev
 data-catalog.anduril.dev
 data-catalog.andurildev.com
 data-catalogo.andurildev.com
@@ -3654,6 +3659,7 @@ foxglove.chaos.anduril.dev
 foxglove.gov.anduril.dev
 foxglovew.anduril.dev
 fpa-program-planner.non-prod.eng.anduril.dev
+fpotter-test.non-prod.eng.anduril.dev
 fr.dev2.k.wolt.com
 fr.epicgames.dev
 fr.whatnot.com
@@ -4597,6 +4603,7 @@ keycloak.rdf.anduril.au
 keycloak.rdf.jip.anduril.com
 kibana.wolt.com
 kit-inspection.non-prod.eng.anduril.dev
+kit-it.non-prod.eng.anduril.dev
 knative.mdp-sandbox.eng.anduril.dev
 kr.epicgames.dev
 kracko.andurildev.com
@@ -7472,6 +7479,8 @@ staging.trs.framework.anduril.dev
 stagingc.superhuman.com
 staginge.anduril.com
 star-route.non-prod.eng.anduril.dev
+stas-test-2.mdp-dev.eng.anduril.dev
+stas-test-2.mdp-sandbox.eng.anduril.dev
 stas-test.mdp-dev.eng.anduril.dev
 stas-test.mdp-sandbox.eng.anduril.dev
 stas.non-prod.eng.anduril.dev
@@ -7982,6 +7991,14 @@ uns-2j-kn.mdp-dev.eng.anduril.dev
 uns-2j-kn.mdp-sandbox.eng.anduril.dev
 uns-api.mdp-sandbox.eng.anduril.dev
 uns-bot.mdp-sandbox.eng.anduril.dev
+uns-e2e-final.mdp-dev.eng.anduril.dev
+uns-e2e-final.mdp-sandbox.eng.anduril.dev
+uns-e2e-test1.mdp-dev.eng.anduril.dev
+uns-e2e-test1.mdp-sandbox.eng.anduril.dev
+uns-e2e-test2.mdp-dev.eng.anduril.dev
+uns-e2e-test2.mdp-sandbox.eng.anduril.dev
+uns-e2e-test3.mdp-dev.eng.anduril.dev
+uns-e2e-test3.mdp-sandbox.eng.anduril.dev
 uns-ingest.mdp-sandbox.eng.anduril.dev
 uns-onboard-smoke.mdp-dev.eng.anduril.dev
 uns-onboard-smoke.mdp-sandbox.eng.anduril.dev
