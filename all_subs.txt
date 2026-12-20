@@ -2125,6 +2125,7 @@ community.epicgames.dev
 communitylink.superhuman.com
 commvault.it.anduril.dev
 compass.anduril.dev
+component-library.non-prod.eng.anduril.dev
 composable.andurildev.com
 composableuu.andurildev.com
 composites-tools.eng.anduril.dev
@@ -2338,6 +2339,7 @@ csms1-dotmatrix.network.anduril.com
 ctalucci-oc42-scan.mdp-sandbox.eng.anduril.dev
 ctalucci-opensearch-dashboards.mdp-sandbox.eng.anduril.dev
 ctd.chariot.andurildev.com
+ctp-hive-mind.non-prod.eng.anduril.dev
 ctp-pla.non-prod.eng.anduril.dev
 ctp-planner.non-prod.eng.anduril.dev
 cuas-dev.andurildev.com
@@ -8149,6 +8151,7 @@ umh-console.mdp-sandbox.eng.anduril.dev
 umh-grafana.mdp-sandbox.eng.anduril.dev
 umh-hivemq.mdp-sandbox.eng.anduril.dev
 umh-nodered.mdp-sandbox.eng.anduril.dev
+unbound.non-prod.eng.anduril.dev
 unclass-peer-1.dil-char.andurildev.com
 unclass-peer-1.dil-test.andurildev.com
 unclass-peer-1.jos.gcp.andurildev.com
@@ -8272,6 +8275,7 @@ valkyrie.anduril.com
 vanguard-ingest.non-prod.eng.anduril.dev
 vanguard.andurildev.com
 vantage.imaging.anduril.dev
+vantage.non-prod.eng.anduril.dev
 var-tracker-qa.eng.anduril.dev
 var-tracker.non-prod.eng.anduril.dev
 vast-admin-mcp.atlassian-stage.anduril.dev
