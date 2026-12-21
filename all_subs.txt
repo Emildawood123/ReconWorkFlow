@@ -1823,6 +1823,7 @@ chidori.itools.anduril.dev
 chidori2.itools-dev.anduril.dev
 chinaannog.en.dev2.k.wolt.com
 chopini.lib.dev2.k.wolt.com
+chronicler.eng.anduril.dev
 chronicler.non-prod.eng.anduril.dev
 ci-administinvoicingatoinvoicingg.util.wolt.com
 ci-administrator-docker.util.wolt.com
@@ -4516,6 +4517,8 @@ jama.andurildev.com
 jama.eng.anduril.dev
 james-koll.preview.dev.whatnot.com
 jan.andurildev.com
+jarvis-resourcing.eng.anduril.dev
+jarvis-resourcing.non-prod.eng.anduril.dev
 jasmine.anduril.com
 jays-and-cees-qa.eng.anduril.dev
 jays-and-cees-stg.eng.anduril.dev
@@ -4772,6 +4775,7 @@ latveria.mdp-sandbox.eng.anduril.dev
 launch-me.non-prod.eng.anduril.dev
 launch.wolt.com
 law.epicgames.dev
+laydown-optimizer.non-prod.eng.anduril.dev
 lb.schema-registry.developer.anduril.com
 lc2-integration-1.andurildev.com
 lc2-integration-2.andurildev.com
