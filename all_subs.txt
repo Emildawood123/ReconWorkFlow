@@ -577,6 +577,7 @@ airflowe.wolt.com
 airmaneuver.eng.anduril.dev
 airmaneuver.non-prod.eng.anduril.dev
 airmaneuverukprojects.non-prod.eng.anduril.dev
+airspace-request.non-prod.eng.anduril.dev
 ais-dashboards.non-prod.eng.anduril.dev
 ais-demo-1.andurildev.com
 ais-infra-testing.andurildev.com
@@ -2576,6 +2577,7 @@ ddb-pipeline-0.andurildev.com
 ddb-pipeline-1.andurildev.com
 ddb-pipeline-2.andurildev.com
 ddb-pipeline-3.andurildev.com
+ddia.non-prod.eng.anduril.dev
 de.epicgames.dev
 de.wolt.com
 de6.epicgames.dev
@@ -2584,6 +2586,7 @@ deconfliction.non-prod.eng.anduril.dev
 dede.epicgames.dev
 dedicated-plan-demo.sandbox.anduril.au
 deepsouthrunner.dev2.k.wolt.com
+defcon-discrepancy-report.non-prod.eng.anduril.dev
 defcon.non-prod.eng.anduril.dev
 defect-dojo-pro.anduril.dev
 defect-dojo-prom.anduril.dev
@@ -2835,6 +2838,7 @@ diffs.mfx.andurildev.com
 digi24m.dev2.k.wolt.com
 digital-design-tool-staging.anduril.dev
 digital-design-tool.anduril.dev
+digital-mfg-config.non-prod.eng.anduril.dev
 digitalbabyg.dev2.k.wolt.com
 dil-azure.anduril.com
 dil-char-unclass-peer-1.dil-char.andurildev.com
