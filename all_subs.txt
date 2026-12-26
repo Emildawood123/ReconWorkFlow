@@ -8114,6 +8114,7 @@ the-tracker.non-prod.eng.anduril.dev
 the-tracker.stage.eng.anduril.dev
 thelasttestofthenight.non-prod.eng.anduril.dev
 thermalstruct-dev.non-prod.eng.anduril.dev
+theseus.non-prod.eng.anduril.dev
 this-is-hot.non-prod.eng.anduril.dev
 this-is-hot.qa.eng.anduril.dev
 thrasher-9000.non-prod.eng.anduril.dev
