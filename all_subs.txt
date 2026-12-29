@@ -4294,6 +4294,7 @@ hivemq-ws.mdp-sandbox.eng.anduril.dev
 hivemq.mdp-sandbox.eng.anduril.dev
 hk.epicgames.dev
 hk7.epicgames.dev
+hm-planning-hub.non-prod.eng.anduril.dev
 hm-poc.anduril.dev
 hobbot.non-prod.eng.anduril.dev
 hoist.anduril.dev
