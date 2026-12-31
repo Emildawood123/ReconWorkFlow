@@ -2839,6 +2839,7 @@ diffs.mfx.andurildev.com
 digi24m.dev2.k.wolt.com
 digital-design-tool-staging.anduril.dev
 digital-design-tool.anduril.dev
+digital-mfg-config.eng.anduril.dev
 digital-mfg-config.non-prod.eng.anduril.dev
 digitalbabyg.dev2.k.wolt.com
 dil-azure.anduril.com
@@ -7209,6 +7210,7 @@ routing-part-v3-importer.qa.eng.anduril.dev
 routing-utils.eng.anduril.dev
 routing-utils.non-prod.eng.anduril.dev
 routing-utils.qa.eng.anduril.dev
+roz.forge-qa.eng.anduril.dev
 rps.mfx.andurildev.com
 rr-efm-readiness-tracker.eng.anduril.dev
 rr-efm-readiness-tracker.non-prod.eng.anduril.dev
