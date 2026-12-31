@@ -7632,6 +7632,7 @@ space-platform.non-prod.eng.anduril.dev
 space-platform.stage.eng.anduril.dev
 space-proposals-capture.eng.anduril.dev
 space-proposals-capture.non-prod.eng.anduril.dev
+space-shift-scheduler.eng.anduril.dev
 space-shift-scheduler.non-prod.eng.anduril.dev
 space-sim.andurildev.com
 space-sim.dev.anduril.com
@@ -8676,6 +8677,7 @@ wrench-wms-toolkit-stg.eng.anduril.dev
 wrench-wms-toolkit.eng.anduril.dev
 wrench-wms-toolkit.non-prod.eng.anduril.dev
 ws-3p-dev.anduril.com
+ws-deadshot-pmf-scorecard.non-prod.eng.anduril.dev
 ws-demo.anduril.com
 ws-part-pilot.non-prod.eng.anduril.dev
 ws-program-dashboard.non-prod.eng.anduril.dev
