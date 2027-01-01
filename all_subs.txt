@@ -8677,6 +8677,7 @@ wrench-wms-toolkit-stg.eng.anduril.dev
 wrench-wms-toolkit.eng.anduril.dev
 wrench-wms-toolkit.non-prod.eng.anduril.dev
 ws-3p-dev.anduril.com
+ws-deadshot-pmf-dashboard.non-prod.eng.anduril.dev
 ws-deadshot-pmf-scorecard.non-prod.eng.anduril.dev
 ws-demo.anduril.com
 ws-part-pilot.non-prod.eng.anduril.dev
